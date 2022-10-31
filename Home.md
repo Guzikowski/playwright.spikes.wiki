@@ -6,6 +6,8 @@ This is just a hack
 
 [My Tests Short](My-Tests)
 
-[Test 2](My-Tests#test-2)
+[Test 2 short](My-Tests#test-2)
+
+[Test 2 url](https://github.com/Guzikowski/Playwright_E2E_API_Calls/wiki/My-Tests#test-2)
 
 
