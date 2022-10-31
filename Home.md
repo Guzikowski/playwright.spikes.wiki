@@ -6,4 +6,6 @@ This is just a hack
 
 [My Tests Short](My-Tests)
 
+[Test 2](#test-2)
+
 
